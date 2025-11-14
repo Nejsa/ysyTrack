@@ -1,16 +1,41 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+En moderne webapplikasjon for å **spore trening, vaner og fremgang** – bygget med React, Node.js, Express og MongoDB.  
+Målet er å hjelpe brukere med å holde seg konsekvente og nå målene sine gjennom visuelle grafer og enkel dataregistrering.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🌐 Demo
+🔗 Live versjon: [https://ysytrack.vercel.app](https://ysytrack.vercel.app) **Kommer senere**
+📦 Backend API: [https://ysytrack-api.onrender.com](https://ysytrack-api.onrender.com) **Kommer senere**
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📸 Skjermbilder
 
-## Expanding the ESLint configuration
+| Dashboard | Workout Log | Habits Page |
+|------------|--------------|--------------|
+| ![Dashboard](./screenshots/dashboard.png) | ![Workout Log](./screenshots/workouts.png) | ![Habits](./screenshots/habits.png) | 
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Kommer senere**
+
+---
+
+## 🚀 Teknologier brukt
+
+**Frontend:**
+- ⚛️ React + Vite  
+- 🎨 Tailwind CSS  
+- 📊 Recharts (for grafer)
+- 🔄 Axios (API-kall)
+
+**Backend:**
+- 🧠 Node.js + Express  
+- 🗄️ MongoDB + Mongoose  
+- 🔑 JWT for autentisering
+
+**DevOps:**
+- ☁️ Docker & Kubernetes (frontend deploy)
+- 🛠️ Render / Railway (backend deploy)
+- 🐙 GitHub (versjonskontroll)
+
+---
